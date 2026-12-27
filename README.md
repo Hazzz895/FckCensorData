@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20322863/b9e66563.a.37573328-2/100x100" alt="Присяду">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/141358677">Присяду</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/21845907">wakemeluv</a>, <a href="https://music.yandex.ru/artist/22204550">way4teno?</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/4406810/156656ba.a.14196538-1/100x100" alt="Тили-бом">
 			</td>
 			<td>
