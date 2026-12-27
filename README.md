@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20322863/38e42747.a.42979244-2/100x100" alt="Бар 2 лесбухи">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/153453252">Бар 2 лесбухи</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4708318">Jillzay</a>, <a href="https://music.yandex.ru/artist/6805441">Cheenah</a>, <a href="https://music.yandex.ru/artist/546290">Benz</a>, <a href="https://music.yandex.ru/artist/3246342">Скриптонит</a>, <a href="https://music.yandex.ru/artist/5489695">104</a>, <a href="https://music.yandex.ru/artist/5271118">Truwer</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10641165/ca9e13da.a.29475631-1/100x100" alt="ПОДАРОК">
 			</td>
 			<td>
