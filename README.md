@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17649213/39c2e627.a.5740906-5/100x100" alt="Смерти больше нет">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/43204417">Смерти больше нет</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3753800">IC3PEAK</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14247687/0f717849.a.36376575-2/100x100" alt="Sorry Mama Ama Still Sniper">
 			</td>
 			<td>
