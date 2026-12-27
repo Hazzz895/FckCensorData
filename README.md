@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16469857/9e100909.a.23539250-2/100x100" alt="Влюблино">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/107367768">Влюблино</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/7714432">Lida</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14439424/2fa9e88f.a.4464927-3/100x100" alt="Нужен Xanax">
 			</td>
 			<td>
