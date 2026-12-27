@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20622967/b422a0bb.a.44571477-1/100x100" alt="rockstar">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/157343141">rockstar</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/23011012">3g0th2002</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15499524/5bbd371e.a.37297576-1/100x100" alt="айсберг">
 			</td>
 			<td>
