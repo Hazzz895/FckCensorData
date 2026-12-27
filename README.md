@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/5503671/cde0444c.a.25735359-1/100x100" alt="Фенибут">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/69420846">Фенибут</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/9588923">нексюша</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20622967/b422a0bb.a.44571477-1/100x100" alt="rockstar">
 			</td>
 			<td>
