@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15406468/4117d4fc.a.37770296-1/100x100" alt="чёрный шёлк">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/141807397">чёрный шёлк</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/19005736">3umph</a>, <a href="https://music.yandex.ru/artist/16186675">dope17</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10092855/8dab12ba.a.27928024-1/100x100" alt="Клянусь">
 			</td>
 			<td>
