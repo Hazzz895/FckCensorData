@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/23335426/d0a6f272.a.45495316-1/100x100" alt="Первый">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/36879869">Первый</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5312447">Kuznetsky Squad</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17655650/086ce2a6.a.3601073-2/100x100" alt="Tearz">
 			</td>
 			<td>
