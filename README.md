@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17655650/086ce2a6.a.3601073-2/100x100" alt="Tearz">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/29863102">Tearz</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4443004">PHARAOH</a>, <a href="https://music.yandex.ru/artist/4480055">Boulevard Depo</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17649213/39c2e627.a.5740906-5/100x100" alt="Смерти больше нет">
 			</td>
 			<td>
