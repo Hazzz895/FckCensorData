@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20855185/882a8fac.a.42934051-1/100x100" alt="ФРУКТОВЫЙ">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/153345658">ФРУКТОВЫЙ</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/26246344">ЭЛЕВЕН ЭЙТ</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15406468/4117d4fc.a.37770296-1/100x100" alt="чёрный шёлк">
 			</td>
 			<td>
