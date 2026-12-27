@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17722696/3c1798eb.a.39700745-1/100x100" alt="ты в моих мыслях навсегда">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/146122668">ты в моих мыслях навсегда</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/17457611">урал гайсин</a>, <a href="https://music.yandex.ru/artist/23634747">снялцепи</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/2358262/6e2a2403.a.10009371-1/100x100" alt="Отключили свет">
 			</td>
 			<td>
