@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14439424/2fa9e88f.a.4464927-3/100x100" alt="Нужен Xanax">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/35699152">Нужен Xanax</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4623010">Паша Техник</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/23335426/d0a6f272.a.45495316-1/100x100" alt="Первый">
 			</td>
 			<td>

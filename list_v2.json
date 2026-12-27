@@ -432,6 +432,9 @@
                         }
                     ],
                     "title": "Роди мне 1000 детей!"
+                },
+                "35699152": {
+                    "title": "Нужен Xanax"
                 }
             },
             "albums": {
@@ -852,7 +855,8 @@
                         {
                             "id": 36879869,
                             "durationMs": 145502
-                        }
+                        },
+                        35699152
                     ],
                     "urlTemplate": "raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%"
                 }
