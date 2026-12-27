@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/4406810/156656ba.a.14196538-1/100x100" alt="Тили-бом">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/78803018">Тили-бом</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6371674">Каникулы Бонифация</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/5503671/cde0444c.a.25735359-1/100x100" alt="Фенибут">
 			</td>
 			<td>
