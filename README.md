@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15499524/5bbd371e.a.37297576-1/100x100" alt="айсберг">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/140740617">айсберг</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/8257520">greyrock</a>, <a href="https://music.yandex.ru/artist/16946584">tewiq</a>, <a href="https://music.yandex.ru/artist/23300354">тёмный принц</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20855185/882a8fac.a.42934051-1/100x100" alt="ФРУКТОВЫЙ">
 			</td>
 			<td>
