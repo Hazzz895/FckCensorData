@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20013662/789e28d1.a.37458189-4/100x100" alt="Jet">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/141103777">Jet</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/9969522">YASMI</a>, <a href="https://music.yandex.ru/artist/3892062">MACAN</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14247687/0f717849.a.36376575-2/100x100" alt="Arrivederci 2">
 			</td>
 			<td>
