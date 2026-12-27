@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17681324/93e96aab.a.24091978-2/100x100" alt="Double Cup">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/108924318">Double Cup</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5781113">MORGENSHTERN</a>, <a href="https://music.yandex.ru/artist/17798361">kizary</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20031403/7418d704.a.6623689-3/100x100" alt="Только сегодня">
 			</td>
 			<td>

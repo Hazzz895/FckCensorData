@@ -435,6 +435,9 @@
                 },
                 "35699152": {
                     "title": "Нужен Xanax"
+                },
+                "108924318": {
+                    "title": "Double Cup"
                 }
             },
             "albums": {
@@ -896,7 +899,8 @@
                         },
                         29851848,
                         46950235,
-                        48591492
+                        48591492,
+                        108924318
                     ],
                     "urlTemplate": "raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%"
                 }
