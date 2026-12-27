@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20322863/80a6323e.a.42888049-3/100x100" alt="летник">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/153232438">летник</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/23300354">тёмный принц</a>, <a href="https://music.yandex.ru/artist/13992820">madk1d</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/6386858/38d3fa6d.a.30004878-1/100x100" alt="ADRENACHROME">
 			</td>
 			<td>
