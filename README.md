@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/6386858/38d3fa6d.a.30004878-1/100x100" alt="ADRENACHROME">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/123250881">ADRENACHROME</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/19669032">CODE80</a>, <a href="https://music.yandex.ru/artist/17408214">ALLME</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17696724/97533cde.a.10283-2/100x100" alt="Опиум для никого">
 			</td>
 			<td>
