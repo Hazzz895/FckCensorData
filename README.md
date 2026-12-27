@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/7852894/6ca905b5.a.25573804-1/100x100" alt="Блэсс">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/113140425">Блэсс</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5880813">OG Buda</a>, <a href="https://music.yandex.ru/artist/7956575">YUNGWAY</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/7852894/6ca905b5.a.25573804-1/100x100" alt="Касание">
 			</td>
 			<td>
