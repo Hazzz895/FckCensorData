@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/34131/da2365f2.a.3599372-1/100x100" alt="Champagne Squirt">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/29851848">Champagne Squirt</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4443004">PHARAOH</a>, <a href="https://music.yandex.ru/artist/4480055">Boulevard Depo</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20322863/b9e66563.a.37573328-2/100x100" alt="Присяду">
 			</td>
 			<td>
