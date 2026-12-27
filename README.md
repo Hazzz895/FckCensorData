@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659805/cdd030ad.a.41699886-1/100x100" alt="Патимэйкер">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/46950235">Патимэйкер</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/1547500">Пика</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/34131/da2365f2.a.3599372-1/100x100" alt="Champagne Squirt">
 			</td>
 			<td>
