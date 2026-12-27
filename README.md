@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10103188/542566a3.a.26762937-1/100x100" alt="сможем ли мы">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/115902221">сможем ли мы</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6312364">MAYOT</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10103188/542566a3.a.26762937-1/100x100" alt="на память">
 			</td>
 			<td>
