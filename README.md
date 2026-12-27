@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14247687/0f717849.a.36376575-2/100x100" alt="Arrivederci 2">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/138562796">Arrivederci 2</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/12666124">FRIENDLY THUG 52 NGG</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10703962/48ba1442.a.28005387-1/100x100" alt="#деньгименяют">
 			</td>
 			<td>
