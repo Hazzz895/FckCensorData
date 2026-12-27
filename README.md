@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10092855/8dab12ba.a.27928024-1/100x100" alt="Клянусь">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/117745709">Клянусь</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/494394">Aarne</a>, <a href="https://music.yandex.ru/artist/8911627">uglystephan</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17655650/fe410a6f.a.28026987-4/100x100" alt="Back To Back">
 			</td>
 			<td>
