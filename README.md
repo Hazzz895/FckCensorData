@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/5412783/179b91e9.a.24274160-1/100x100" alt="Магазин">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/109584275">Магазин</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/7956575">YUNGWAY</a>, <a href="https://music.yandex.ru/artist/8484204">BUSHIDO ZHO</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17681324/93e96aab.a.24091978-2/100x100" alt="Double Cup">
 			</td>
 			<td>
