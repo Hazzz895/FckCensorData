@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10641165/ca9e13da.a.29475631-1/100x100" alt="ПОДАРОК">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/122065507">ПОДАРОК</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/16830876">АКУЛИЧ</a>, <a href="https://music.yandex.ru/artist/7448207">Молодой Платон</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/5412783/179b91e9.a.24274160-1/100x100" alt="Магазин">
 			</td>
 			<td>
