@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17696724/97533cde.a.10283-2/100x100" alt="Опиум для никого">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/28123190">Опиум для никого</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/41134">Агата Кристи</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20322863/38e42747.a.42979244-2/100x100" alt="Бар 2 лесбухи">
 			</td>
 			<td>

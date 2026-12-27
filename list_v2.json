@@ -438,6 +438,9 @@
                 },
                 "108924318": {
                     "title": "Double Cup"
+                },
+                "28123190": {
+                    "title": "Опиум для никого"
                 }
             },
             "albums": {
@@ -903,7 +906,11 @@
                         108924318,
                         109584275,
                         122065507,
-                        153453252
+                        153453252,
+                        {
+                            "id": 28123190,
+                            "durationMs": 236696
+                        }
                     ],
                     "urlTemplate": "raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%"
                 }
