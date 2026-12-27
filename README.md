@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10703962/48ba1442.a.28005387-1/100x100" alt="#деньгименяют">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/118793117">#деньгименяют</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/10880992">Серега Пират</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17649213/197a9416.a.42837594-1/100x100" alt="Инкассатор">
 			</td>
 			<td>
