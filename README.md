@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17649213/197a9416.a.42837594-1/100x100" alt="Инкассатор">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/153116884">Инкассатор</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5625690">ROCKET</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16469857/9e100909.a.23539250-2/100x100" alt="Влюблино">
 			</td>
 			<td>
