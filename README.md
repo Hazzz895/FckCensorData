@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/9784575/a7a31a0f.a.25926224-1/100x100" alt="RIOT MUZIK">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/113990670">RIOT MUZIK</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/13739916">9mice</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/18172800/0b49f797.a.15237030-10/100x100" alt="hu3ta (VJLink)">
 			</td>
 			<td>
