@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/18172800/0b49f797.a.15237030-10/100x100" alt="hu3ta (VJLink)">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/81936384">hu3ta (VJLink)</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5880813">OG Buda</a>, <a href="https://music.yandex.ru/artist/6142275">SODA LUV</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20322863/80a6323e.a.42888049-3/100x100" alt="летник">
 			</td>
 			<td>
