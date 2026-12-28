@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/113160/20c54630.a.4443939-1/100x100" alt="Чайлдфри">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/129100862">Чайлдфри</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/160970">Noize MC</a>, <a href="https://music.yandex.ru/artist/4623000">Монеточка</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/9784575/a7a31a0f.a.25926224-1/100x100" alt="RIOT MUZIK">
 			</td>
 			<td>
