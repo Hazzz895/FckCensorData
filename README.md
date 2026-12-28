@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20305588/938bf3ba.a.38955511-2/100x100" alt="Casino">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/132182984">Casino</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/11307507">ICEGERGERT</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/2355477/2bd6e39d.a.11246103-2/100x100" alt="Baby mama">
 			</td>
 			<td>
