@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16154377/6489ace6.a.9425747-2/100x100" alt="Аugust">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/55561798">Аugust</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4110067">Intelligency</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10874616/5974c383.a.30418237-1/100x100" alt="Он гениален">
 			</td>
 			<td>
