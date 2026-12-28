@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/2355477/2bd6e39d.a.11246103-2/100x100" alt="Baby mama">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/68070362">Baby mama</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3246342">Скриптонит</a>, <a href="https://music.yandex.ru/artist/6805476">Райда</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16154377/6489ace6.a.9425747-2/100x100" alt="Аugust">
 			</td>
 			<td>
