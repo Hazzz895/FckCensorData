@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10874616/5974c383.a.30418237-1/100x100" alt="Он гениален">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/71139099">Он гениален</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/9564778">WOKAWÓNA</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/175191/d25943b3.a.4459539-1/100x100" alt="Spaceship">
 			</td>
 			<td>
