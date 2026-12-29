@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17722696/bd566c04.a.42437769-1/100x100" alt="Когда я вырасту">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/152216027">Когда я вырасту</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/23011012">3g0th2002</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17649213/3bf41342.a.42534208-1/100x100" alt="Heeey Chiki Chiki">
 			</td>
 			<td>
