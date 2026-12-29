@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/23335426/d0a6f272.a.45495316-1/100x100" alt="Клубника">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/36879874">Клубника</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5312447">Kuznetsky Squad</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17699177/786e7adc.a.28465269-8/100x100" alt="Вкопанные">
 			</td>
 			<td>
