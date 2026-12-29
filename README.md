@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/4388221/20eb7fbb.a.17440062-1/100x100" alt="juggernaut (Prod. by PLVSTIC)">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/89105507">juggernaut (Prod. by PLVSTIC)</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/11067300">shadowraze</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/5457712/a0ebf660.a.18409279-1/100x100" alt="psiblades">
 			</td>
 			<td>
