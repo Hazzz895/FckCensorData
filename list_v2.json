@@ -445,6 +445,17 @@
                 "144622062": {
                     "title": "овердоз",
                     "version": "Перезалив"
+                },
+                "155807913": {
+                    "title": "семнадцать ножевых",
+                    "version": "Перезалив",
+                    "albums": [
+                        {
+                            "id": 42285953,
+                            "title": "заставь меня плакать",
+                            "coverUri": "music-avatars.music.yandex.net/get-music-content/19752797/6adc73db.a.42285953-1/%%"
+                        }
+                    ]
                 }
             },
             "albums": {
