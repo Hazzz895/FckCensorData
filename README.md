@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16406615/6c3fa5eb.a.41011233-1/100x100" alt="Amsterdam">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/35899923">Amsterdam</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/975699">Макс Корж</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17722696/bd566c04.a.42437769-1/100x100" alt="Когда я вырасту">
 			</td>
 			<td>
