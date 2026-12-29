@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/5412783/16225503.a.19914373-1/100x100" alt="HELLA PLAYERS">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/89575171">HELLA PLAYERS</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3676308">OBLADAET</a>, <a href="https://music.yandex.ru/artist/4480160">JEEMBO</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/21694580/ccd5b629.a.12503878-1/100x100" alt="Привычка">
 			</td>
 			<td>
