@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10874616/1613cd76.a.30471239-1/100x100" alt="В нереальной зоне">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/119454080">В нереальной зоне</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/16738467">dabbackwood</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/8096180/286fb58d.a.25343668-1/100x100" alt="3 бара">
 			</td>
 			<td>
