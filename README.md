@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/4399834/0415f8b8.a.17439837-1/100x100" alt="Монетка">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/34972337">Монетка</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3313381">ЛСП</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15317937/2ea340f0.a.35858220-1/100x100" alt="Не все дома">
 			</td>
 			<td>
