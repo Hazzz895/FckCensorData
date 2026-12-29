@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17784780/61517b0c.a.4525060-2/100x100" alt="Louis Vuitton Kiss">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/36063269">Louis Vuitton Kiss</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4443004">PHARAOH</a>, <a href="https://music.yandex.ru/artist/4480055">Boulevard Depo</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16464214/4003ab32.a.4461970-2/100x100" alt="Упражнения Для Дикции">
 			</td>
 			<td>
