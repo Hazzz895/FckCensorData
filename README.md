@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659805/cdd030ad.a.41699886-1/100x100" alt="Кмон">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/46950203">Кмон</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/1547500">Пика</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17784780/61517b0c.a.4525060-2/100x100" alt="Louis Vuitton Kiss">
 			</td>
 			<td>
