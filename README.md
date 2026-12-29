@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15682289/6bc1eeab.a.25250341-2/100x100" alt="МАЙ МАЙ">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/112361079">МАЙ МАЙ</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6988798">LOVV66</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659240/aaf385ea.a.11045729-1/100x100" alt="Ананасовый сироп">
 			</td>
 			<td>
