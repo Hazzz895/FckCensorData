@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15134515/2f849259.a.37501964-1/100x100" alt="DIOR SAUVAGE">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/141197170">DIOR SAUVAGE</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/21369837">Дмитрий Уткин</a>, <a href="https://music.yandex.ru/artist/23681913">2nd.gf</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16485602/99706016.a.6009560-2/100x100" alt="Помогите Элли">
 			</td>
 			<td>
