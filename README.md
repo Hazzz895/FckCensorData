@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16464214/535555d9.a.38937367-1/100x100" alt="Russian Paradise">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/48591836">Russian Paradise</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/168661">АК-47</a>, <a href="https://music.yandex.ru/artist/165162">Ноггано</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659805/cdd030ad.a.41699886-1/100x100" alt="Кмон">
 			</td>
 			<td>
