@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10210263/2bb1ba5b.a.28315906-1/100x100" alt="Вандал">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/107242499">Вандал</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5613645">ЗоХа</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17699177/82f94773.a.6623753-2/100x100" alt="У щет мен">
 			</td>
 			<td>
