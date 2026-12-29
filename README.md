@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14662984/71e1c446.a.37731094-1/100x100" alt="ты не одна">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/141720839">ты не одна</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/21516057">диссоциативное расстройство</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15682289/e9301358.a.37154248-3/100x100" alt="меня убило">
 			</td>
 			<td>
