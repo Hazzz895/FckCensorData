@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16485602/99706016.a.6009560-2/100x100" alt="Помогите Элли">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/44804929">Помогите Элли</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5313769">pyrokinesis</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/4399834/0415f8b8.a.17439837-1/100x100" alt="Монетка">
 			</td>
 			<td>
