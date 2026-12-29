@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17699177/786e7adc.a.28465269-8/100x100" alt="Вкопанные">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/119845239">Вкопанные</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/9729220">Молодой калуга</a>, <a href="https://music.yandex.ru/artist/7194299">163ONMYNECK</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17655650/fe410a6f.a.28026987-4/100x100" alt="All My Members Are CEO">
 			</td>
 			<td>
