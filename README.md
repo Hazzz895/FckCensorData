@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17770778/b6dc2074.a.33137818-2/100x100" alt="болен">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/130747374">болен</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/16186675">dope17</a>, <a href="https://music.yandex.ru/artist/21249078">mapt0v</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10874616/eab60219.a.30255814-1/100x100" alt="Какая?">
 			</td>
 			<td>
