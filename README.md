@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17681324/8abfe78a.a.40891031-1/100x100" alt="Abu Dhabi Ba6y">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/148717008">Abu Dhabi Ba6y</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6531894">Платина</a>, <a href="https://music.yandex.ru/artist/5880813">OG Buda</a>, <a href="https://music.yandex.ru/artist/6312364">MAYOT</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17722696/1ebadc7a.a.40565920-6/100x100" alt="реквием2000">
 			</td>
 			<td>
