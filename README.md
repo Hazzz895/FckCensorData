@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17699177/82f94773.a.6623753-2/100x100" alt="У щет мен">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/48592091">У щет мен</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/168661">АК-47</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/23335426/d0a6f272.a.45495316-1/100x100" alt="Клубника">
 			</td>
 			<td>
