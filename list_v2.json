@@ -997,6 +997,10 @@
                         {
                             "id": 119296541,
                             "durationMs": 147853
+                        },
+                        {
+                            "id": 67304889,
+                            "durationMs": 119171
                         }
                     ],
                     "urlTemplate": "raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%"

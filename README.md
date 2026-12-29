@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659240/aaf385ea.a.11045729-1/100x100" alt="Ананасовый сироп">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/67304889">Ананасовый сироп</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/2855649">Natan</a>, <a href="https://music.yandex.ru/artist/5780809">Ганвест</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/9867886/324e0e93.a.28227569-1/100x100" alt="Стоматологичка">
 			</td>
 			<td>
