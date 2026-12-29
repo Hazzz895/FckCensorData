@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15406468/0c897710.a.9647864-2/100x100" alt="КРАСНОЕ ВИНО ФРИСТАЙЛ">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/61693504">КРАСНОЕ ВИНО ФРИСТАЙЛ</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5781113">MORGENSHTERN</a>, <a href="https://music.yandex.ru/artist/8615481">Frame Tamer</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15682289/d28634fa.a.38937142-1/100x100" alt="Заборосносимый">
 			</td>
 			<td>
