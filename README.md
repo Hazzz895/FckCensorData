@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20622967/3d1545c6.a.5795190-1/100x100" alt="ДРИПСЭТ">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/43528294">ДРИПСЭТ</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4865954">GONE.Fludd</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20305588/938bf3ba.a.38955511-2/100x100" alt="Casino">
 			</td>
 			<td>
