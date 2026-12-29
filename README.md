@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10092855/44716050.a.26593713-1/100x100" alt="Танцуй">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/115485659">Танцуй</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/11515815">Lover</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17770778/64e1ee26.a.34088747-1/100x100" alt="Money Flow">
 			</td>
 			<td>
