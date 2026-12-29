@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/8096180/286fb58d.a.25343668-1/100x100" alt="3 бара">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/112590216">3 бара</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6803310">WormGanger</a>, <a href="https://music.yandex.ru/artist/4513009">Polyana</a>, <a href="https://music.yandex.ru/artist/17528482">Baby Melo</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15682289/6bc1eeab.a.25250341-2/100x100" alt="МАЙ МАЙ">
 			</td>
 			<td>
