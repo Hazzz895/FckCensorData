@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16464214/4003ab32.a.4461970-2/100x100" alt="Упражнения Для Дикции">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/35680969">Упражнения Для Дикции</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3140586">Гарри Топор</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/13529784/0adecf0d.a.3599376-2/100x100" alt="Проснись и пеки">
 			</td>
 			<td>
