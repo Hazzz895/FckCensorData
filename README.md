@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15682289/d28634fa.a.38937142-1/100x100" alt="Заборосносимый">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/48592150">Заборосносимый</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/168661">АК-47</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16464214/535555d9.a.38937367-1/100x100" alt="Russian Paradise">
 			</td>
 			<td>
