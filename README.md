@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15317937/2ea340f0.a.35858220-1/100x100" alt="Не все дома">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/137292071">Не все дома</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/160970">Noize MC</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17770778/e0f9adf8.a.35836367-1/100x100" alt="Сын от чёрных королев">
 			</td>
 			<td>
