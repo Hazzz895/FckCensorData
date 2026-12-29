@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10874616/eab60219.a.30255814-1/100x100" alt="Какая?">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/123803041">Какая?</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/20263077">whyspurky</a>, <a href="https://music.yandex.ru/artist/13552919">whylovly</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10874616/1613cd76.a.30471239-1/100x100" alt="В нереальной зоне">
 			</td>
 			<td>
