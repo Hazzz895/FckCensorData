@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16450533/2f66205c.a.8379305-2/100x100" alt="Кровавая баня">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/56533616">Кровавая баня</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3789570">2rbina 2rista</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/99892/47ee4155.a.8155765-1/100x100" alt="20К">
 			</td>
 			<td>
