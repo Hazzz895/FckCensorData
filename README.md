@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/99892/47ee4155.a.8155765-1/100x100" alt="20К">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/51928715">20К</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5949962">KUSH LOVERS</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20031403/7418d704.a.6623689-3/100x100" alt="Если бы">
 			</td>
 			<td>
