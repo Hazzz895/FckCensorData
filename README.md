@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17722696/1ebadc7a.a.40565920-6/100x100" alt="реквием2000">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/147993020">реквием2000</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5824240">CMH</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14662984/71e1c446.a.37731094-1/100x100" alt="ты не одна">
 			</td>
 			<td>
