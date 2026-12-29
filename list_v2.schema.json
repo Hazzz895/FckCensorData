@@ -352,6 +352,7 @@
         "derivedColors": {},
         "ogImage": { "type": "string" },
         "specialAudioResources": { "type": "array", "items": { "type": "string" } },
+        "version": { "type": "string" },
         "__fckCensor": { "$ref": "#/$defs/FckCensorSpoofData" }
       },
       "additionalProperties": false
