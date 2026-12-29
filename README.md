@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/5457712/a0ebf660.a.18409279-1/100x100" alt="psiblades">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/92075105">psiblades</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/11067300">shadowraze</a>, <a href="https://music.yandex.ru/artist/13346029">babyswishh1</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20305588/cb0d25bd.a.43597549-1/100x100" alt="Витя">
 			</td>
 			<td>
