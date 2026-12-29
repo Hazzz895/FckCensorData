@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/9707577/a57b7160.a.25940935-1/100x100" alt="skyline ryodan">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/114023363">skyline ryodan</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/11067300">shadowraze</a>, <a href="https://music.yandex.ru/artist/19321123">jzxdx</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/4388221/20eb7fbb.a.17440062-1/100x100" alt="juggernaut (Prod. by PLVSTIC)">
 			</td>
 			<td>
