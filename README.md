@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/13529784/0adecf0d.a.3599376-2/100x100" alt="Проснись и пеки">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/29851852">Проснись и пеки</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4443004">PHARAOH</a>, <a href="https://music.yandex.ru/artist/4480055">Boulevard Depo</a>, <a href="https://music.yandex.ru/artist/4480059">Bootychaaain</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14350511/ce29c509.a.485385-4/100x100" alt="Апокалипсис">
 			</td>
 			<td>
