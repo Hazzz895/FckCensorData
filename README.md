@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19035207/b9851787.a.8770958-1/100x100" alt="Секс по-питерски">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/58021701">Секс по-питерски</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6230297">КлоуКома</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16450533/2f66205c.a.8379305-2/100x100" alt="Кровавая баня">
 			</td>
 			<td>
