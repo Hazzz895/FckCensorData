@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/9867886/324e0e93.a.28227569-1/100x100" alt="Стоматологичка">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/119296541">Стоматологичка</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/7194299">163ONMYNECK</a>, <a href="https://music.yandex.ru/artist/8484204">BUSHIDO ZHO</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10210263/2bb1ba5b.a.28315906-1/100x100" alt="Вандал">
 			</td>
 			<td>
