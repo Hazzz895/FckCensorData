@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17770778/e0f9adf8.a.35836367-1/100x100" alt="Сын от чёрных королев">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/137242383">Сын от чёрных королев</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/11307507">ICEGERGERT</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10703962/11ad91c0.a.28212549-1/100x100" alt="Если я pull up">
 			</td>
 			<td>
