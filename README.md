@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20031403/7418d704.a.6623689-3/100x100" alt="Если бы">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/48591481">Если бы</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/41191">Баста</a>, <a href="https://music.yandex.ru/artist/158454">GUF</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15134515/2f849259.a.37501964-1/100x100" alt="DIOR SAUVAGE">
 			</td>
 			<td>
