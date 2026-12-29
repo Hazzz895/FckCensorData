@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/21694580/ccd5b629.a.12503878-1/100x100" alt="Привычка">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/71981695">Привычка</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/8095900">Три дня дождя</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19035207/b9851787.a.8770958-1/100x100" alt="Секс по-питерски">
 			</td>
 			<td>
