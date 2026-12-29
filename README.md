@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17770778/64e1ee26.a.34088747-1/100x100" alt="Money Flow">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/133137054">Money Flow</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/10886466">Baby Cute</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/9707577/a57b7160.a.25940935-1/100x100" alt="skyline ryodan">
 			</td>
 			<td>
