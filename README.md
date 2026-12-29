@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14854709/8a091495.a.35176178-1/100x100" alt="Not for Me">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/135609501">Not for Me</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/19123352">GLORY O'VISION</a>, <a href="https://music.yandex.ru/artist/3121608">GUZAR</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17770778/b6dc2074.a.33137818-2/100x100" alt="болен">
 			</td>
 			<td>
