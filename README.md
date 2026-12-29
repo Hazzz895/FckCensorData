@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14350511/ce29c509.a.485385-4/100x100" alt="Апокалипсис">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/14659040">Апокалипсис</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/774745">Витя АК</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17681324/8abfe78a.a.40891031-1/100x100" alt="Abu Dhabi Ba6y">
 			</td>
 			<td>
