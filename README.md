@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17696724/442a6ff1.a.40393234-1/100x100" alt="Полина">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/48591533">Полина</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/165162">Ноггано</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659805/9f25211f.a.45185886-1/100x100" alt="Любовь HD1080">
 			</td>
 			<td>
