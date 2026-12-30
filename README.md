@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20372582/38a2c5fc.a.17788287-6/100x100" alt="Забытый бала">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/49801994">Забытый бала</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6069279">Santiz</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17696724/442a6ff1.a.40393234-1/100x100" alt="Полина">
 			</td>
 			<td>
