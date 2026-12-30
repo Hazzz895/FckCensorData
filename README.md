@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19035207/aab9e55a.a.25511786-8/100x100" alt="HAHAHA">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/109708192">HAHAHA</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4439056">SALUKI</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10103188/542566a3.a.26762937-1/100x100" alt="друг(ой)">
 			</td>
 			<td>
