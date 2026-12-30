@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14299670/839df7f2.a.36417583-1/100x100" alt="Москва (Не Про)">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/138670452">Москва (Не Про)</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4443004">PHARAOH</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14299670/839df7f2.a.36417583-1/100x100" alt="Родная Душа">
 			</td>
 			<td>
