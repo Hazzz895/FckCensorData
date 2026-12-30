@@ -465,6 +465,9 @@
                 },
                 "154930120": {
                     "title": "Zazagartner"
+                },
+                "154930123": {
+                    "title": "Подарите зазу))"
                 }
             },
             "albums": {
@@ -1072,7 +1075,8 @@
                             "id": 85327090,
                             "durationMs": 130900
                         },
-                        154930132
+                        154930132,
+                        154930123
                     ],
                     "urlTemplate": "raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%"
                 }

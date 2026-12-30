@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20305588/cb0d25bd.a.43597549-1/100x100" alt="Подарите зазу))">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/154930123">Подарите зазу))</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/26482137">5mamnet</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20305588/cb0d25bd.a.43597549-1/100x100" alt="Zazagartner">
 			</td>
 			<td>
