@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/4076749/45f79e1a.a.14407003-1/100x100" alt="NHL MONEY">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/79338767">NHL MONEY</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3676308">OBLADAET</a>, <a href="https://music.yandex.ru/artist/5297961">THRILL PILL</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659240/8c64358a.a.13066216-10/100x100" alt="Фагаю">
 			</td>
 			<td>
