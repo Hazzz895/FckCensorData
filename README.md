@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14247687/1825538c.a.33285775-2/100x100" alt="Пепел Запятых">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/131121693">Пепел Запятых</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4865954">GONE.Fludd</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19035207/aab9e55a.a.25511786-8/100x100" alt="ЗВУЧИТ КАК ПЛАН (KREEM’S INTRO)">
 			</td>
 			<td>
