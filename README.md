@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659805/430df119.a.32350465-1/100x100" alt="Если Бог с нами">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/128765035">Если Бог с нами</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3892062">MACAN</a>, <a href="https://music.yandex.ru/artist/3470286">HUGOS</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659805/430df119.a.32350465-1/100x100" alt="21+">
 			</td>
 			<td>
