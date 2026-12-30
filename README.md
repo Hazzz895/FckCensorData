@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16469857/6d3818c7.a.28122625-2/100x100" alt="Фобия">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/119057922">Фобия</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/9478135">Кишлак</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15134515/e34d53eb.a.22172320-2/100x100" alt="Calmer">
 			</td>
 			<td>
