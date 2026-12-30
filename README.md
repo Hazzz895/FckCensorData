@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/99892/2e5502a2.a.6072366-1/100x100" alt="98 Flow">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/45239758">98 Flow</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5701276">Big Baby Tape</a>, <a href="https://music.yandex.ru/artist/3095130">Хаски</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17784780/1f19ddca.a.3580220-2/100x100" alt="На твоём теле">
 			</td>
 			<td>
