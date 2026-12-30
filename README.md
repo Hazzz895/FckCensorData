@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20305588/cb0d25bd.a.43597549-1/100x100" alt="Ореол">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/154930132">Ореол</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/26482137">5mamnet</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20900757/2c62cb38.a.16270950-6/100x100" alt="Биполярный">
 			</td>
 			<td>
