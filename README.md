@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17784780/ca01b609.a.29694503-2/100x100" alt="sad amber perfume">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/122636202">sad amber perfume</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/19984589">королевский XVII</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20305588/cb0d25bd.a.43597549-1/100x100" alt="Подарите зазу))">
 			</td>
 			<td>
