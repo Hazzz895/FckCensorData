@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10641165/6fa350f5.a.12905026-2/100x100" alt="Смеси">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/74013837">Смеси</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/10403295">рэ.прэса</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20372582/38a2c5fc.a.17788287-6/100x100" alt="Забытый бала">
 			</td>
 			<td>
