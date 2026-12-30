@@ -18217,6 +18217,17 @@
 				<a href="https://music.yandex.ru/artist/3315646">Порнофильмы</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/6300975/97cd8f62.a.22317422-1/100x100" alt="По душам">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/104013430">По душам</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/1636897">MOT</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 

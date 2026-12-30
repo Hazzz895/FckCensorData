@@ -468,6 +468,9 @@
                 },
                 "154930123": {
                     "title": "Подарите зазу))"
+                },
+                "104013430": {
+                    "durationMs": 145554
                 }
             },
             "albums": {
@@ -1089,6 +1092,10 @@
                         {
                             "id": 147713024,
                             "durationMs": 66900
+                        },
+                        {
+                            "durationMs": 145554,
+                            "id": 104013430
                         }
                     ],
                     "urlTemplate": "raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%"
