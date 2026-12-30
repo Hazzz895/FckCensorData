@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17784780/1f19ddca.a.3580220-2/100x100" alt="На твоём теле">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/29720947">На твоём теле</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4443004">PHARAOH</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16496077/a1a5c204.a.16000752-5/100x100" alt="Толер">
 			</td>
 			<td>
