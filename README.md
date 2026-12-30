@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/13663712/9f934498.a.32813260-1/100x100" alt="Окраина">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/129946406">Окраина</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/17760331">Whole Lotta Swag</a>, <a href="https://music.yandex.ru/artist/3246342">Скриптонит</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17784780/ca01b609.a.29694503-2/100x100" alt="sad amber perfume">
 			</td>
 			<td>
