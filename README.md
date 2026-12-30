@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19035207/aab9e55a.a.25511786-8/100x100" alt="THE GOOD THE BAD &amp; THE UGLY">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/112996869">THE GOOD THE BAD &amp; THE UGLY</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4439056">SALUKI</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19035207/aab9e55a.a.25511786-8/100x100" alt="LAGG OUT">
 			</td>
 			<td>
