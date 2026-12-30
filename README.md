@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14854709/8eb720f1.a.36168575-1/100x100" alt="GLOCK17">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/138066984">GLOCK17</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/8484204">BUSHIDO ZHO</a>, <a href="https://music.yandex.ru/artist/4462686">Yanix</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14369544/ea151c66.a.34398451-1/100x100" alt="призрак оперы">
 			</td>
 			<td>
