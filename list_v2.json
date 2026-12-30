@@ -459,6 +459,9 @@
                 },
                 "148716953": {
                     "title": "Опиаты Круг"
+                },
+                "150853439": {
+                    "title": "iNeedweed"
                 }
             },
             "albums": {
@@ -1056,7 +1059,8 @@
                         112996873,
                         112996874,
                         112996876,
-                        131121693
+                        131121693,
+                        150853439
                     ],
                     "urlTemplate": "raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%"
                 }

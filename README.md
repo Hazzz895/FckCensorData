@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17649213/3bf41342.a.42534208-1/100x100" alt="iNeedweed">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/150853439">iNeedweed</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/21408727">Anonymous Ember</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14247687/1825538c.a.33285775-2/100x100" alt="Пепел Запятых">
 			</td>
 			<td>
