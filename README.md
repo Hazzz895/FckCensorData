@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10092855/8dab12ba.a.27928024-1/100x100" alt="4 ur girl">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/118618027">4 ur girl</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/494394">Aarne</a>, <a href="https://music.yandex.ru/artist/5701276">Big Baby Tape</a>, <a href="https://music.yandex.ru/artist/8135481">Toxi$</a>, <a href="https://music.yandex.ru/artist/999162">Chief Keef</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10092855/8dab12ba.a.27928024-1/100x100" alt="Там, где я">
 			</td>
 			<td>
