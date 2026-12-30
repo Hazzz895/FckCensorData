@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/5579153/8fe929e7.a.20688843-1/100x100" alt="Антикобыла (prod. by SHEEPY)">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/99182056">Антикобыла (prod. by SHEEPY)</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/7659999">Daybe</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/4076749/45f79e1a.a.14407003-1/100x100" alt="NHL MONEY">
 			</td>
 			<td>
