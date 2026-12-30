@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20900757/2c62cb38.a.16270950-6/100x100" alt="Биполярный">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/85327090">Биполярный</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/10065389">Scally Milano</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17649213/3bf41342.a.42534208-1/100x100" alt="R.I.P">
 			</td>
 			<td>
