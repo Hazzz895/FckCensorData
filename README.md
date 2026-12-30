@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14350511/a87fb70a.a.37284676-1/100x100" alt="общага">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/138786935">общага</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/21516057">диссоциативное расстройство</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14854709/8eb720f1.a.36168575-1/100x100" alt="GLOCK17">
 			</td>
 			<td>
