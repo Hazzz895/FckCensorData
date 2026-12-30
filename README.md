@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19035207/aab9e55a.a.25511786-8/100x100" alt="MAGDALENE">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/112996874">MAGDALENE</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4439056">SALUKI</a>, <a href="https://music.yandex.ru/artist/5880813">OG Buda</a>, <a href="https://music.yandex.ru/artist/7637883">SABU</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19035207/aab9e55a.a.25511786-8/100x100" alt="ТАК ЛЕГКО ЗАМЁРЗНУТЬ">
 			</td>
 			<td>
