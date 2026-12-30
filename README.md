@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/10092855/8dab12ba.a.27928024-1/100x100" alt="Там, где я">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/118618026">Там, где я</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/494394">Aarne</a>, <a href="https://music.yandex.ru/artist/17303154">ALBLAK 52</a>, <a href="https://music.yandex.ru/artist/41191">Баста</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16469857/6d3818c7.a.28122625-2/100x100" alt="Фобия">
 			</td>
 			<td>
