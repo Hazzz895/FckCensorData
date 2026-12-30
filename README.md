@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15134515/e34d53eb.a.22172320-2/100x100" alt="Calmer">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/103574252">Calmer</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/12666124">FRIENDLY THUG 52 NGG</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/5579153/8fe929e7.a.20688843-1/100x100" alt="Антикобыла (prod. by SHEEPY)">
 			</td>
 			<td>
