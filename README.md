@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16496077/a1a5c204.a.16000752-5/100x100" alt="Толер">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/93012515">Толер</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/9478135">Кишлак</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15406468/0c897710.a.9647864-2/100x100" alt="КРАСНОЕ ВИНО ФРИСТАЙЛ">
 			</td>
 			<td>
