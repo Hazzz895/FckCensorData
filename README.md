@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20031403/87b7c817.a.36596514-2/100x100" alt="popstar">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/139093054">popstar</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/15700811">Garcon Maigre</a>, <a href="https://music.yandex.ru/artist/5373532">Перемотка</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14350511/a87fb70a.a.37284676-1/100x100" alt="общага">
 			</td>
 			<td>
