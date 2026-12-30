@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659805/9f25211f.a.45185886-1/100x100" alt="Любовь HD1080">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/46965245">Любовь HD1080</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/2765185">Каспийский Груз</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/99892/2e5502a2.a.6072366-1/100x100" alt="98 Flow">
 			</td>
 			<td>
