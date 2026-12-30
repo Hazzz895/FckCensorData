@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19035207/aab9e55a.a.25511786-8/100x100" alt="ЗВУЧИТ КАК ПЛАН (KREEM’S INTRO)">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/112996876">ЗВУЧИТ КАК ПЛАН (KREEM’S INTRO)</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4439056">SALUKI</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19035207/aab9e55a.a.25511786-8/100x100" alt="MAGDALENE">
 			</td>
 			<td>
