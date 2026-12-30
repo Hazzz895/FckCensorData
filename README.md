@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20189877/ad5b873b.a.40763668-1/100x100" alt="снял :т">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/147713024">снял :т</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/17484267">KAMZ0NER</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20031403/87b7c817.a.36596514-2/100x100" alt="popstar">
 			</td>
 			<td>
