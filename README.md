@@ -9,6 +9,17 @@
 	<tbody>
 		<tr>
 			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/14369544/ea151c66.a.34398451-1/100x100" alt="призрак оперы">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/133903967">призрак оперы</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/19005736">3umph</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
 				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/13663712/9f934498.a.32813260-1/100x100" alt="Окраина">
 			</td>
 			<td>
