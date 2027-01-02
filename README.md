@@ -18316,6 +18316,17 @@
 				<a href="https://music.yandex.ru/artist/3246342">Скриптонит</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15401259/f6ed2b0a.a.39682701-1/100x100" alt="Маха">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/48592477">Маха</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/165162">Ноггано</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
