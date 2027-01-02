@@ -18349,6 +18349,17 @@
 				<a href="https://music.yandex.ru/artist/3325756">YUNG TRAPPA</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/3226792/9dfe1d86.a.12650359-1/100x100" alt="Без даты">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/73092507">Без даты</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6766971">УННВ</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
