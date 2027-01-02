@@ -18382,6 +18382,17 @@
 				<a href="https://music.yandex.ru/artist/9478135">Кишлак</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/5708920/acbab3f3.a.20684923-1/100x100" alt="Отпустил">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/99172317">Отпустил</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6312364">MAYOT</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
