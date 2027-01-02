@@ -18327,6 +18327,17 @@
 				<a href="https://music.yandex.ru/artist/165162">Ноггано</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16154377/65e377b1.a.7299979-2/100x100" alt="Перо">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/52033774">Перо</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6841371">Ramil'</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
