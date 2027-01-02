@@ -483,6 +483,9 @@
                 },
                 "50534120": {
                     "durationMs": 266057
+                },
+                "23090240": {
+                    "durationMs": 236307
                 }
             },
             "albums": {
@@ -1124,6 +1127,10 @@
                         {
                             "durationMs": 266057,
                             "id": 50534120
+                        },
+                        {
+                            "durationMs": 236307,
+                            "id": 23090240
                         }
                     ],
                     "urlTemplate": "raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%"

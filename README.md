@@ -18272,6 +18272,17 @@
 				<a href="https://music.yandex.ru/artist/6766971">УННВ</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/4747389/26bf0251.a.15220271-1/100x100" alt="Тот самый тип">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/23090240">Тот самый тип</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4462686">Yanix</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
