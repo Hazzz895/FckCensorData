@@ -18283,6 +18283,17 @@
 				<a href="https://music.yandex.ru/artist/4462686">Yanix</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17699177/a2e09859.a.41116486-1/100x100" alt="Баблгам">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/48123773">Баблгам</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5766526">LIL KRYSTALLL</a>, <a href="https://music.yandex.ru/artist/6766571">ninotriggz</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
