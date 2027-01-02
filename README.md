@@ -18294,6 +18294,17 @@
 				<a href="https://music.yandex.ru/artist/5766526">LIL KRYSTALLL</a>, <a href="https://music.yandex.ru/artist/6766571">ninotriggz</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/103235/40e6968a.a.6555456-1/100x100" alt="Яма">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/48127369">Яма</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6766971">УННВ</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
