@@ -18338,6 +18338,17 @@
 				<a href="https://music.yandex.ru/artist/6841371">Ramil'</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17659240/619129f5.a.43006122-1/100x100" alt="Люк скайуокер">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/53586392">Люк скайуокер</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3325756">YUNG TRAPPA</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
