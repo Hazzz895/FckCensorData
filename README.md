@@ -18371,6 +18371,17 @@
 				<a href="https://music.yandex.ru/artist/3246342">Скриптонит</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/16496077/a1a5c204.a.16000752-5/100x100" alt="Нонсенс">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/84423662">Нонсенс</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/9478135">Кишлак</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
