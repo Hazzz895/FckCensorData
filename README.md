@@ -18250,6 +18250,17 @@
 				<a href="https://music.yandex.ru/artist/158454">GUF</a>, <a href="https://music.yandex.ru/artist/5344895">SLIMUS</a>, <a href="https://music.yandex.ru/artist/233940">Птаха</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20164422/8e7fc9f1.a.43871333-1/100x100" alt="KAMAZ">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/80479352">KAMAZ</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6758956">dlb</a>, <a href="https://music.yandex.ru/artist/8133295">DJ Blyatman</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
