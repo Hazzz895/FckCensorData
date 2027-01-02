@@ -18261,6 +18261,17 @@
 				<a href="https://music.yandex.ru/artist/6758956">dlb</a>, <a href="https://music.yandex.ru/artist/8133295">DJ Blyatman</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20322863/f3bc382a.a.6985251-7/100x100" alt="Беларага">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/50534120">Беларага</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/6766971">УННВ</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
