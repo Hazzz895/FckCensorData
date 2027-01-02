@@ -18360,6 +18360,17 @@
 				<a href="https://music.yandex.ru/artist/6766971">УННВ</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20900757/cabc52c8.a.15180872-3/100x100" alt="Бэлмэйн">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/81747392">Бэлмэйн</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3246342">Скриптонит</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
