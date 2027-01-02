@@ -18239,6 +18239,17 @@
 				<a href="https://music.yandex.ru/artist/4853655">TVETH</a>, <a href="https://music.yandex.ru/artist/4480055">Boulevard Depo</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/15406468/37ce5602.a.62048-3/100x100" alt="Мутная">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/42498658">Мутная</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/158454">GUF</a>, <a href="https://music.yandex.ru/artist/5344895">SLIMUS</a>, <a href="https://music.yandex.ru/artist/233940">Птаха</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
