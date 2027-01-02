@@ -471,6 +471,9 @@
                 },
                 "104013430": {
                     "durationMs": 145554
+                },
+                "68016272": {
+                    "durationMs": 170031
                 }
             },
             "albums": {
@@ -1096,6 +1099,10 @@
                         {
                             "durationMs": 145554,
                             "id": 104013430
+                        },
+                        {
+                            "durationMs": 170031,
+                            "id": 68016272
                         }
                     ],
                     "urlTemplate": "raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/%%"

@@ -18228,6 +18228,17 @@
 				<a href="https://music.yandex.ru/artist/1636897">MOT</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/17681324/a19fbb20.a.6579900-10/100x100" alt="Metro">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/68016272">Metro</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/4853655">TVETH</a>, <a href="https://music.yandex.ru/artist/4480055">Boulevard Depo</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
