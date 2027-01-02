@@ -18305,6 +18305,17 @@
 				<a href="https://music.yandex.ru/artist/6766971">УННВ</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/20031403/20799d24.a.4416463-4/100x100" alt="Точно не нужно новых">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/48592065">Точно не нужно новых</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/3246342">Скриптонит</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
