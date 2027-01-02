@@ -18393,6 +18393,17 @@
 				<a href="https://music.yandex.ru/artist/6312364">MAYOT</a>
 			</td>
 		</tr>
+		<tr>
+			<td>
+				<img width="40px" height="40px" src="https://avatars.yandex.net/get-music-content/19752797/cbcf4c33.a.41450051-1/100x100" alt="Сука упакована">
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/track/109050938">Сука упакована</a>
+			</td>
+			<td>
+				<a href="https://music.yandex.ru/artist/5952624">Kali</a>, <a href="https://music.yandex.ru/artist/16710371">Malcolm Kush</a>
+			</td>
+		</tr>
 	</tbody>
 </table>
 
